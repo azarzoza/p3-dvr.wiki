@@ -1,5 +1,5 @@
 ## 1. Why does this project need to exist?
-### This project needs to exist because remotes are necessary and useful for many components of products that are used daily. This project allows students to think about what are the necessary buttons that users rely on and the buttons that are extraneous and unnecessary components of DVR remote specifically. 
+###This project needs to exist because remotes are necessary and useful for many components of products that are used daily. This project allows students to think about what are the necessary buttons that users rely on and the buttons that are extraneous and unnecessary components of DVR remote specifically. 
 
 ## 2. What aspects of this project are good user experiences?
 ### Good user experiences would entail minimal buttons on a remote that will accomplish all the tasks that the user wants to do with their remote. 
