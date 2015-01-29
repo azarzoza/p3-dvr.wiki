@@ -2,7 +2,7 @@
 ###This project needs to exist because remotes are necessary and useful for many components of products that are used daily. This project allows students to think about what are the necessary buttons that users rely on and the buttons that are extraneous and unnecessary components of DVR remote specifically. 
 
 ## 2. What aspects of this project are good user experiences?
-###Good user experiences would entail minimal buttons on a remote that will accomplish all the tasks that the user wants to do with their remote. 
+Good user experiences would entail minimal buttons on a remote that will accomplish all the tasks that the user wants to do with their remote. 
 The remote should be simple, easy to use, wireless, possibly an app that can be downloaded to your phone and sync to all the devices that the user wants to control. The user should be able to control which device they are communicating with and be able to have the same features so they are able to get used to all the DVR controls. 
 
 ## 3. What aspects of this project are bad user experiences?
