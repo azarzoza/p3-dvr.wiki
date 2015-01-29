@@ -6,7 +6,7 @@ Good user experiences would entail minimal buttons on a remote that will accompl
 The remote should be simple, easy to use, wireless, possibly an app that can be downloaded to your phone and sync to all the devices that the user wants to control. The user should be able to control which device they are communicating with and be able to have the same features so they are able to get used to all the DVR controls. 
 
 ## 3. What aspects of this project are bad user experiences?
-###
+Having to download a new app and the first initial learning of the "remote." Syncing to all the devices that user wants to control with their DRV remote. 
 
 
 ## 4. Describe the user(s) of, and also how they are using -- this project?
