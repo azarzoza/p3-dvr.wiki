@@ -13,4 +13,4 @@ Having to download a new app and the first initial learning of the "remote." Syn
 Users of this product/project would be mobile device owners who have a television, computer, radio, dvd player, game console, and/or other household products that they want to control remotely from their phone, say from another room of their home. 
 
 ## 5. What solutions may exist to improve the overall User Experience (UX)? Reference
-###
+A simple clean design that is easy to navigate and versatile for multiple users of the dvr remote. 
